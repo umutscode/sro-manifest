@@ -1,10 +1,10 @@
 {
-"version": "2026.12.28-1702",
+"version": "2026.12.28-1713",
 "filename": "sro-renderer-demo.exe",
-"sha256": "c47f1e2d401b7adda414bb9fa1e68ddc0894d3903a83f6ff761ab53d61fbbcc9",
+"sha256": "5b4caca384613f67e299217b6f405e987986232187716f20cf4c9e447c7c0366",
 "size": 11833856,
 "profile": "release",
-"updated_at": "2026-12-28T14:04:15.3514976Z",
+"updated_at": "2026-12-28T14:15:29.3075426Z",
 "gateway_host": "prtwi-176-33-95-254.run.pinggy-free.link",
 "gateway_port": 44041,
 "update_host": "dnyaz-176-33-95-254.run.pinggy-free.link",
