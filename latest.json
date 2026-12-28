@@ -1,12 +1,12 @@
 {
-"version": "2026.12.28-1231",
+"version": "2026.12.28-1241",
 "filename": "sro-renderer-demo.exe",
-"sha256": "0c280755fa8fe8680995a8efa20fc8b364727bd5da517b9322e82500e95aa7d3",
-"size": 11811328,
+"sha256": "f88ef7c63e72152c5bc4b3aa5e1dc24ad1459971b3f14e2ddcfafec43ef8dc35",
+"size": 11812352,
 "profile": "release",
-"updated_at": "2026-12-28T09:33:32.9974841Z",
-"gateway_host": "lyfsl-176-33-95-254.run.pinggy-free.link",
-"gateway_port": 33283,
+"updated_at": "2026-12-28T09:43:25.4345206Z",
+"gateway_host": "tvmck-176-33-95-254.run.pinggy-free.link",
+"gateway_port": 40263,
 "update_host": "kzahw-176-33-95-254.run.pinggy-free.link",
 "update_port": 36683
 }
